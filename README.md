@@ -1,3 +1,5 @@
+![Sulaiman Al-Jutayli: cybersecurity student and web developer](banner.webp)
+
 # Hi, I'm Sulaiman Al-Jutayli 👋
 
 **Cybersecurity student & web developer** from Al-Qassim, Saudi Arabia.
